@@ -1,0 +1,14 @@
+- Home
+- Introduction
+  - [Features]()
+  - [Security Checks]()
+  - [Demo]()
+- [Installation]()
+- Usage
+  - [Adding product info]()
+  - [Validating licenses]()
+  - [Tracking license usage]()
+  - [Additional features]()
+- Activating premium licenses
+  - [Features]()
+  - [Usage]()
