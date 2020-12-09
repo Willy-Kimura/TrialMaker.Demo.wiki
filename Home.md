@@ -1,5 +1,5 @@
 Welcome to `TrialMaker` Wikis!
-> We will continue adding more pages over time.
+> **Note:** Wikis is currently a work-in-progress.
 
 - [Home]()
 - [Installation](https://github.com/Willy-Kimura/TrialMaker.Demo/wiki/Installation)
