@@ -1,7 +1,7 @@
 Welcome to `TrialMaker` Wikis!
 
 - [Home]()
-- [Installation]()
+- [Installation](/Installation)
 - [Features]()
 - [Demo]()
 - [Usage]()
