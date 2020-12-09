@@ -1,1 +1,1 @@
-[Homepage](https://github.com/Willy-Kimura/TrialMaker.Demo/wiki/)
+[Home](https://github.com/Willy-Kimura/TrialMaker.Demo/wiki/)
